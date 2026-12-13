@@ -3,7 +3,7 @@
 ## Opis aplikacije
 FitBook je spletna aplikacija za rezervacijo terminov v fitnesu. Namen aplikacije je, da lahko uporabniki na enem mestu pogledajo treninge, proste termine in svoje rezervacije. Namenjena je obiskovalcem fitnesa, trenerjem in administratorjem.
 
-## Funkcionalnosti
+## Načrtovane funkcionalnosti
 - Registracija, prijava in odjava
 - Pregled in iskanje treningov
 - Rezervacija in odpoved termina
@@ -19,7 +19,7 @@ Za zdaj so podatki samo primeri in obrazci še ne shranjujejo podatkov.
 
 ## Podatkovna baza
 V prihodnosti bi aplikacija shranjevala naslednje podatke:
-- User – ID, ime, email, geslo in vloga
+- User – ID, ime, email, zgoščeno geslo (passwordHash) in vloga
 - Training – ID, ime treninga, opis in težavnost
 - Session – ID, ID treninga, čas in število mest
 - Booking – ID, ID uporabnika, ID termina in stanje rezervacije
@@ -72,16 +72,18 @@ Za preverjanje prevajanja uporabimo:
 npm run build
 ```
 
-## Tedenski načrt dela
+## Tedenski načrt in pregled rezultatov
 
-| Teden | Načrt dela |
-|---|---|
-| 1 | Izbira ideje, načrt aplikacije in osnutki |
-| 2 | Izdelava komponent in navigacije |
-| 3 | Izdelava strani in obrazcev |
-| 4 | Urejanje videza in ponovna uporaba komponent |
-| 5 | Dodajanje Angular Material in Font Awesome |
-| 6 | Testiranje, dokumentacija in oddaja |
+| Načrtovani datum | Načrt dela | Končni rezultat | Težave in omejitve | Naslednji korak |
+|---|---|---|---|---|
+| 4. 11. 2026 | Načrtovanje aplikacije | Ideja FitBook, osnutki in podatkovni model | Določitev obsega aplikacije | Izdelava komponent |
+| 11. 11. 2026 | Izdelava osnovne strukture | Glava, navigacija, noga in komponente | Povezovanje strani | Izdelava obrazcev |
+| 18. 11. 2026 | Izdelava uporabniškega vmesnika | Sedem različnih strani in obrazci | Obrazci brez shranjevanja podatkov | Urejanje videza |
+| 25. 11. 2026 | Oblikovanje aplikacije | CSS, TrainingCard in InfoCard | Prilagoditev mobilnim zaslonom | Dodajanje knjižnic |
+| 2. 12. 2026 | Angular Material in Font Awesome | Šest vrst Material komponent in osem ikon | Usklajevanje videza | Testiranje |
+| 9. 12. 2026 | Testiranje in dokumentacija | Uspešen zagon, build, mobilni prikaz in GitHub | Manjkajoča ikona favicon.ico | Oddaja projekta |
+
+Datumi predstavljajo načrtovane termine dela, rezultati pa stanje končnega projekta.
 
 ## Dnevnik dela
 
