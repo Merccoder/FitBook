@@ -1,4 +1,11 @@
-FitBook – oddaja
+FitBook – oddaja projekta
 
-V projektu so koda, README, osnutki, načrt dela in sedem slik aplikacije.
-Pred oddajo dopolni dnevnik dela, preveri npm run build in prikaz na telefonu. Načrt dodaj v GitHub Projects in naredi posnetek. V Moodle oddaj povezavo do repozitorija in zahtevane priloge. Če oddajaš tudi ZIP, naj bo brez node_modules.
+GitHub repozitorij:
+https://github.com/Merccoder/FitBook
+
+Načrt dela:
+https://github.com/users/Merccoder/projects/1
+
+Projekt vsebuje izvorno kodo Angular aplikacije, dokumentacijo README.md, osnutke zaslonov, načrt dela in posnetke uporabniškega vmesnika.
+
+Navodila za namestitev in zagon so v README.md.
