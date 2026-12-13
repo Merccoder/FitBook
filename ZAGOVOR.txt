@@ -1,0 +1,9 @@
+FitBook – zagovor
+
+FitBook je spletna aplikacija za rezervacijo terminov v fitnesu. Namen aplikacije je, da lahko uporabnik na enem mestu vidi treninge in termine.
+
+Aplikacija ima sedem strani. To so domov, treningi, rezervacije, prijava, registracija, kontakt in administracija. Glava, navigacija in noga so na vseh straneh enake. Kartici TrainingCard in InfoCard se uporabljata večkrat, da ni treba pisati iste kode na vsaki strani. Podatke dobita prek @Input.
+
+Projekt uporablja Angular, TypeScript, HTML in CSS. Za gumbe, kartice in obrazce je uporabljen Angular Material, za ikone pa Font Awesome. Ikone so uvožene v TypeScript in prikazane s fa-icon. CSS poskrbi tudi za prilagoditev manjšim zaslonom.
+
+Uporabnik bo lahko rezerviral termin, administrator pa bo lahko dodajal in urejal termine. V podatkovni bazi bi bili uporabniki, treningi, termini in rezervacije. Trenutno prijava in rezervacije še ne delujejo zares, saj je pri tej nalogi treba narediti samo izgled aplikacije. Kasneje bi dodali Node.js, REST API in podatkovno bazo.

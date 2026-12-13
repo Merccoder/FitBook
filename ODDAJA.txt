@@ -1,0 +1,4 @@
+FitBook – oddaja
+
+V projektu so koda, README, osnutki, načrt dela in sedem slik aplikacije.
+Pred oddajo dopolni dnevnik dela, preveri npm run build in prikaz na telefonu. Načrt dodaj v GitHub Projects in naredi posnetek. V Moodle oddaj povezavo do repozitorija in zahtevane priloge. Če oddajaš tudi ZIP, naj bo brez node_modules.
